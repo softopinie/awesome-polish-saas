@@ -25,8 +25,11 @@ Polski hosting współdzielony pod WordPressa, WooCommerce oraz lekkie aplikacje
 
 | Narzędzie | Dla kogo najlepiej | Silnik i zasoby | Cena startowa (netto) | Koszt odnowienia (netto) | Szczegółowy test |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Seohost.pl** | WordPress, WooCommerce, szukający szybkości NVMe i niskich odnowień | LiteSpeed Enterprise, Redis, do 150 procesów PHP | od 1 zł (promocja Black Month) / ok. 37 zł standardowo | ok. 127 zł do 217 zł/rok (zależnie od pakietu SH) | [Seohost vs LH.pl: testy 68 ms vs 438 ms](https://softopinie.pl/seohost-vs-lh-pl-2026/) |
-| **LH.pl** | Firmy ceniące polską infolinię telefoniczną i darmowe migracje | Klasyczny Apache, stabilna obsługa klienta | od 37,50 zł (z kodem BLACK70 za pakiet Mango) | od 299 zł/rok (Mango) | [Seohost vs LH.pl: pełne porównanie](https://softopinie.pl/seohost-vs-lh-pl-2026/) |
+| **Seohost.pl** | WordPress, WooCommerce, szukający szybkości NVMe i niskich odnowień | LiteSpeed Enterprise, Redis, 150 do 200 procesów PHP, I/O 350 MB/s | 1 zł (SH 1 i SH 2 w Black Month) / 97 zł SH 3 | 127 zł (SH 1) / 217 zł (SH 2) / 257 zł (SH 3) | [Seohost vs LH.pl](https://softopinie.pl/seohost-vs-lh-pl-2026/) · [Seohost vs Cyber_Folks](https://softopinie.pl/seohost-vs-cyberfolks-2026/) |
+| **LH.pl** | Firmy ceniące polską infolinię telefoniczną i darmowe migracje | Klasyczny Apache, stabilna obsługa klienta | od 37,50 zł (z kodem BLACK70 za pakiet Mango) | od 299 zł do 399 zł/rok | [Seohost vs LH.pl: pełne porównanie](https://softopinie.pl/seohost-vs-lh-pl-2026/) |
+| **Cyber_Folks** | Sklepy wymagające kopii baz co 6h i dużego zaplecza korporacyjnego | LiteSpeed, Redis (tylko w planach WP), 10 do 25 procesów PHP | 9 zł / 3 mies. (WWW) lub 29 zł / 1. rok (wp_SPRINT!) | 449 zł (cyber_SPRINT!) / 749 zł (wp_SPRINT!) | [Seohost vs Cyber_Folks: koszt 3 lat](https://softopinie.pl/seohost-vs-cyberfolks-2026/) |
+
+**Poradnik techniczny:** Zastanawiasz się nad przeprowadzką ze starego hostingu? Zobacz [jak przenieść WordPressa na szybszy hosting bez utraty pozycji w Google i bez utraty maili](https://softopinie.pl/migracja-wordpress-bez-utraty-seo-2026/).
 
 **Krótki wniosek z testów:** Pod kątem samej wydajności koszyka WooCommerce i relacji ceny do odnowienia za 3 lata wygrywa Seohost (szczególnie przy serwerach LiteSpeed i Redis). LH.pl ma sens wtedy, gdy kluczowy jest telefoniczny kontakt z obsługą i pomoc przy przenosinach.
 
@@ -39,7 +42,7 @@ Usługi VPN przetestowane na polskim łączu 1 Gbps pod kątem przepustowości p
 | Narzędzie | Limit urządzeń | Cena w PL (plan 27 mies., netto) | Razem brutto za 27 mies. | Odnowienie roczne (netto) | Pełny test |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **NordVPN** | 10 urządzeń | 9,39 zł/mc (Basic) | 311,84 zł brutto | 451,08 zł/rok | [Recenzja NordVPN 2026](https://softopinie.pl/nordvpn-recenzja-2026/) |
-| **Surfshark** | Bez limitu urządzeń | 8,99 zł/mc (Starter i One w tej samej cenie) | 298,56 zł brutto | 322,41 zł (Starter) / 404,03 zł (One) | [Surfshark vs NordVPN 2026](https://softopinie.pl/surfshark-vs-nordvpn-2026/) |
+| **Surfshark** | Bez limitu urządzeń | 8,99 zł/mc (Starter i One w tej samej cenie) | 298,56 zł brutto | 322,41 zł (Starter) / 404,03 zł (One) | [Recenzja Surfshark 2026](https://softopinie.pl/surfshark-recenzja-2026/) · [Surfshark vs NordVPN](https://softopinie.pl/surfshark-vs-nordvpn-2026/) |
 
 **Na co uważać:** W Polsce różnica za 27 miesięcy między NordVPN a Surfsharkiem stopniała pod koniec listopada 2026 do zaledwie 13,28 zł brutto. Oba serwisy obsługują polskie płatności BLIK, ale przed końcem okresu warto wyłączyć automatyczne odnawianie.
 
@@ -67,6 +70,8 @@ Platformy do newsletterów, lejków sprzedażowych i integracji no code dla pols
 | **Brevo** | Do 300 maili dziennie (bez limitu bazy) | Starter od 14 EUR/mc, Standard od 29 EUR/mc | Rozliczanie za wysłane maile zamiast wielkości bazy, SMS i CRM | [GetResponse vs Brevo vs MailerLite](https://softopinie.pl/getresponse-vs-brevo-vs-mailerlite-2026/) |
 | **MailerLite** | Do 250 subskrybentów | Growing / Advanced (wyższe ceny przy dużych bazach) | Bardzo czysty i prosty edytor drag and drop | [GetResponse vs Brevo vs MailerLite](https://softopinie.pl/getresponse-vs-brevo-vs-mailerlite-2026/) |
 | **Make.com** | 1 000 kredytów miesięcznie | Core od ok. 9 USD/mc | Wizualne łączenie formularzy, CRM, fakturowania i poczty | [Automatyzacja firmy poniżej 200 zł/mc](https://softopinie.pl/automatyzacja-marketingu-malej-firmy-2026/) |
+
+**Darmowe narzędzie online:** Policz miesięczny i roczny koszt swojej bazy w [Interaktywnym kalkulatorze kosztów email marketingu 2026](https://softopinie.pl/kalkulator-email-marketing/).
 
 ---
 
