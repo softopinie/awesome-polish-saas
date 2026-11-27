@@ -29,7 +29,7 @@ Polski hosting współdzielony pod WordPressa, WooCommerce oraz lekkie aplikacje
 | **LH.pl** | Firmy ceniące polską infolinię telefoniczną i darmowe migracje | Klasyczny Apache, stabilna obsługa klienta | od 37,50 zł (z kodem BLACK70 za pakiet Mango) | od 299 zł do 399 zł/rok | [Seohost vs LH.pl: pełne porównanie](https://softopinie.pl/seohost-vs-lh-pl-2026/) |
 | **Cyber_Folks** | Sklepy wymagające kopii baz co 6h i dużego zaplecza korporacyjnego | LiteSpeed, Redis (tylko w planach WP), 10 do 25 procesów PHP | 9 zł / 3 mies. (WWW) lub 29 zł / 1. rok (wp_SPRINT!) | 449 zł (cyber_SPRINT!) / 749 zł (wp_SPRINT!) | [Seohost vs Cyber_Folks: koszt 3 lat](https://softopinie.pl/seohost-vs-cyberfolks-2026/) |
 
-**Poradnik techniczny:** Zastanawiasz się nad przeprowadzką ze starego hostingu? Zobacz [jak przenieść WordPressa na szybszy hosting bez utraty pozycji w Google i bez utraty maili](https://softopinie.pl/migracja-wordpress-bez-utraty-seo-2026/).
+**Darmowe narzędzie i poradnik:** Policz realny koszt 3 lat z 23% VAT, SSL i domenami .pl w [Kalkulatorze kosztu hostingu w Polsce na 3 lata](https://softopinie.pl/kalkulator-hostingu-3-lata/) oraz zobacz [jak przenieść WordPressa na szybszy hosting bez utraty pozycji w Google i bez utraty maili](https://softopinie.pl/migracja-wordpress-bez-utraty-seo-2026/).
 
 **Krótki wniosek z testów:** Pod kątem samej wydajności koszyka WooCommerce i relacji ceny do odnowienia za 3 lata wygrywa Seohost (szczególnie przy serwerach LiteSpeed i Redis). LH.pl ma sens wtedy, gdy kluczowy jest telefoniczny kontakt z obsługą i pomoc przy przenosinach.
 
@@ -113,7 +113,7 @@ Zamiast kopiować banery reklamowe, przeklikaliśmy 9 popularnych usług do same
 * **GetResponse (do 3 grudnia):** do 40% zniżki przy rozliczeniu dwuletnim (30% przy rocznym).
 * **Bez promocji Black Friday 27.11:** Brand24, inFakt i wFirma utrzymały standardowe cenniki roczne.
 
-Pełna tabela ze wszystkimi warunkami odnowień: [Black Friday SaaS 2026 na SoftOpinie.pl](https://softopinie.pl/black-friday-saas-2026/).
+Pełna tabela ze wszystkimi warunkami odnowień oraz stała baza aktywnych kuponów: [Kody rabatowe SaaS, hosting i VPN](https://softopinie.pl/kody-rabatowe/) · [Black Friday SaaS 2026](https://softopinie.pl/black-friday-saas-2026/) · [Metodologia testów i changelog](https://softopinie.pl/metodologia/).
 
 ---
 
