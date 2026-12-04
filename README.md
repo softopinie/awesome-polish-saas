@@ -108,6 +108,18 @@ Polskie programy do wystawiania faktur i samodzielnej księgowości gotowe pod o
 
 ---
 
+## Bazy firm i dane B2B
+
+Źródła świeżych danych o firmach z rejestrów publicznych (CEIDG, KRS) — do prospecting'u, weryfikacji kontrahentów i uzupełniania CRM.
+
+| Narzędzie | Dla kogo najlepiej | Dane i zakres | Cena | Ograniczenia |
+| :--- | :--- | :--- | :--- | :--- |
+| **nowe-firmy.pl** | Zespoły sprzedaży B2B szukające firm w dniu rejestracji, nie po latach | 5,81 mln rekordów z CEIDG, 200–500 nowych wpisów w każdy dzień roboczy: nazwa, NIP, adres, telefon, e-mail, PKD, data rozpoczęcia działalności; filtry branża/miasto/województwo, eksport CSV/CRM, REST API i serwer MCP | 5 wyszukiwań dziennie bezpłatnie bez karty; 69 zł/mc, 588 zł/rok (49 zł/mc przy płatności rocznej), 1250 zł jednorazowo | Baza dotyczy wyłącznie polskiego CEIDG (jednoosobowe działalności i spółki tam zarejestrowane); brak integracji z KSeF; dane kontaktowe bywają nieaktualne, jeśli firma ich nie zgłosiła |
+
+**Darmowe narzędzie:** 5 wyszukiwań dziennie bez karty — [nowe-firmy.pl](https://nowe-firmy.pl).
+
+---
+
 ## Aktywne kody rabatowe i nowości (stan na 03.12.2026)
 
 Zweryfikowane, stałe kody partnerskie oraz nowości opublikowane na początku grudnia 2026 (21 poradników + 2 darmowe kalkulatory JS):
