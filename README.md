@@ -2,7 +2,7 @@
 
 Praktyczny, ręcznie weryfikowany katalog narzędzi B2B SaaS, hostingu NVMe, VPS, VPN, menedżerów haseł, programów do fakturowania (KSeF / MCP) oraz edytorów AI i SEO dla polskich firm, programistów i freelancerów.
 
-Stan na **3 grudnia 2026**: **21 niezależnych poradników i recenzji** polskich narzędzi SaaS, hostingu, VPN i księgowości + **2 darmowe kalkulatory JS**.
+Stan na **5 grudnia 2026**: **22 niezależne poradniki i recenzje** polskich narzędzi SaaS, hostingu, VPN, księgowości i kont firmowych JDG + **2 darmowe kalkulatory JS**.
 
 Bez skopiowanych tekstów reklamowych i bez zmyślonych cenników. Każda cena została sprawdzona bezpośrednio w polskim koszyku z uwzględnieniem VAT oraz realnych kosztów odnowień po pierwszym roku.
 
@@ -16,8 +16,9 @@ Pełne testy, pomiary wydajności i tabele porównawcze publikujemy na [SoftOpin
 * [Email marketing i automatyzacja (n8n vs Make.com)](#email-marketing-i-automatyzacja-n8n-vs-makecom)
 * [Narzędzia AI, SEO i monitoring marki](#narzędzia-ai-seo-i-monitoring-marki)
 * [Fakturowanie, KSeF 2.0 i serwery MCP dla Claude AI](#fakturowanie-ksef-20-i-serwery-mcp-dla-claude-ai)
-* [Aktywne kody rabatowe i nowości (stan na 03.12.2026)](#aktywne-kody-rabatowe-i-nowości-stan-na-03122026)
-* [Jak dodać narzędzie lub poprawić cenę](#jak-dodać-narzędzie-lub-poprawić-cenę)
+* [Konta firmowe JDG i wymiana walut (FX)](#konta-firmowe-jdg-i-wymiana-walut-fx)
+* [Aktywne kody rabatowe i nowości (stan na 05.12.2026)](#aktywne-kody-rabatowe-i-nowości-stan-na-05122026)
+* [Jak dodać narzędzie lub poprawić cenę](#jak-dodać-narz%C4%99dzie-lub-poprawi%C4%87-cen%C4%99)
 
 ---
 
@@ -88,14 +89,14 @@ Polskie i zagraniczne aplikacje do optymalizacji treści pod Google i wyszukiwar
 | :--- | :--- | :--- | :--- | :--- |
 | **NeuronWriter** | Edytor SEO NLP + AI Visibility | Bronze od 23 USD/mc, Gold od 69 USD/mc | Polska firma, świetna relacja ceny do jakości, śledzenie cytowań AI | [Recenzja NeuronWriter 2026](https://softopinie.pl/neuronwriter-recenzja-2026/) |
 | **Surfer SEO (Surfer.ai)** | Zaawansowane SEO | Pakiety w euro od 49 EUR do 299 EUR/mc | Większe zespoły i agencje pracujące na rynkach zagranicznych | [Surfer SEO vs NeuronWriter 2026](https://softopinie.pl/surfer-seo-vs-neuronwriter-2026/) |
-| **Brand24** | Monitoring internetu i mediów | Individual od 299 zł/mc (w rozliczeniu rocznym) | Agencje, sklepy internetowe i marki pilnujące opinii w sieci | [Brand24 recenzja po 3 miesiącach](https://softopinie.pl/brand24-recenzja-2026/) |
+| **Brand24** | Monitoring internetu i mediów | Individual od 299 zł/mc (w rozliczeniu rocznym) | Agencje, sklepy internetowe i marki pilnujące opinii w sieci (aktualizacja 12/2026: zawiera autoryzowany komentarz Mikołaja Winkiela, Chief Evangelist Brand24) | [Brand24 recenzja po 3 miesiącach (z komentarzem Chief Evangelist)](https://softopinie.pl/brand24-recenzja-2026/) |
 | **Jasper / Writesonic** | Copywriting AI | Jasper Pro od 59 USD/mc, Writesonic Starter od 79 USD/mc | Działy marketingu z dużym budżetem na treści anglojęzyczne | [Ranking narzędzi AI do treści 2026](https://softopinie.pl/narzedzia-ai-do-tworzenia-tresci-2026/) |
 
 ---
 
 ## Fakturowanie, KSeF 2.0 i serwery MCP dla Claude AI
 
-Polskie programy do wystawiania faktur i samodzielnej księgowości gotowe pod obowiązkowy Krajowy System e-Faktur (KSeF 2.0) oraz aktualny stan integracji z **Model Context Protocol (MCP)** dla Claude Desktop i Cursor.
+Polskie programy do wystawiania faktur i samodzielnej księgowości gotowe pod obowiązkowy Krajowy System e-Faktur (KSeF 2.0) oraz aktualny stan integracji z Model Context Protocol (MCP) dla Claude Desktop i Cursor.
 
 | Narzędzie | Fakturowanie / Księgowość | Wsparcie MCP (Claude AI) | Co wyróżnia | Ranking i poradnik MCP |
 | :--- | :--- | :--- | :--- | :--- |
@@ -108,14 +109,29 @@ Polskie programy do wystawiania faktur i samodzielnej księgowości gotowe pod o
 
 ---
 
-## Aktywne kody rabatowe i nowości (stan na 03.12.2026)
+## Konta firmowe JDG i wymiana walut (FX)
 
-Zweryfikowane, stałe kody partnerskie oraz nowości opublikowane na początku grudnia 2026 (21 poradników + 2 darmowe kalkulatory JS):
+Porównanie darmowych kont firmowych dla jednoosobowych działalności gospodarczych (JDG) w Polsce pod kątem premii gotówkowych, procedury otwarcia (m.in. mBank Firmootwieracz) oraz realnych kosztów przewalutowania faktur B2B (EUR / USD) z wykorzystaniem Walutomatu.
+
+| Instytucja / Usługa | Koszt prowadzenia | Wyróżnik dla JDG (grudzień 2026) | Szczegółowe porównanie |
+| :--- | :--- | :--- | :--- |
+| **Bank Pekao (Konto Przekorzystne Biznes)** | 0 zł (warunkowo / promo) | Własna sieć oddziałów, aplikacja PeoPay, premie dla nowych JDG | [Konta firmowe JDG: Pekao, Nest, mBank + Walutomat FX](https://softopinie.pl/konto-firmowe-jdg-2026-pekao-nest-mbank/) |
+| **Nest Bank (BIZnest Konto)** | 0 zł bezwarunkowo | Brak opłat za podstawowe przelewy i kartę bez wymogu obrotu | [Konta firmowe JDG: Pekao, Nest, mBank + Walutomat FX](https://softopinie.pl/konto-firmowe-jdg-2026-pekao-nest-mbank/) |
+| **mBank (mBiznes konto / Firmootwieracz)** | 0 zł w promocji | Otwarcie konta i rejestracja JDG online w jednym wniosku (Firmootwieracz) | [Konta firmowe JDG: Pekao, Nest, mBank + Walutomat FX](https://softopinie.pl/konto-firmowe-jdg-2026-pekao-nest-mbank/) |
+| **Walutomat** | Prowizja 0,2% (niżej z rabatem) | Najtańsza wymiana EUR/USD pod faktury SaaS i zagranicznych klientów vs spready bankowe | [Konta firmowe JDG: Pekao, Nest, mBank + Walutomat FX](https://softopinie.pl/konto-firmowe-jdg-2026-pekao-nest-mbank/) |
+
+---
+
+## Aktywne kody rabatowe i nowości (stan na 05.12.2026)
+
+Zweryfikowane, stałe kody partnerskie oraz nowości opublikowane na początku grudnia 2026 (22 poradniki + 2 darmowe kalkulatory JS):
 
 * **Seohost.pl — stały kod partnerski `SOFTOPINIE50`:** **50% zniżki** na hosting NVMe (SH 1–SH 7) oraz serwery VPS NVMe KVM (z wyłączeniem domen). Pełna rozpiska cen brutto: [SeoHost kod rabatowy `SOFTOPINIE50`](https://softopinie.pl/seohost-kod-rabatowy/).
 * **cyber_Folks — kod partnerski `SOFTOPINIE20`:** **20% zniżki** na nowy hosting współdzielony, certyfikaty SSL oraz domeny `.pl`.
 * **NordPass (do 9 grudnia 2026):** plan Premium za **4,39 zł/mc netto** (+3 miesiące gratis), Family dla 6 osób za **7,89 zł/mc netto**.
 * **Grudniowe nowości na SoftOpinie.pl:**
+  * [#28 Konta firmowe JDG (grudzień 2026): Bank Pekao, Nest Bank, mBank Firmootwieracz + porównanie Walutomat FX](https://softopinie.pl/konto-firmowe-jdg-2026-pekao-nest-mbank/)
+  * [Brand24 recenzja 2026 — aktualizacja z autoryzowanym komentarzem Mikołaja Winkiela (Chief Evangelist Brand24)](https://softopinie.pl/brand24-recenzja-2026/)
   * [SeoHost kod rabatowy `SOFTOPINIE50` (SH 1–SH 7 i VPS brutto)](https://softopinie.pl/seohost-kod-rabatowy/)
   * [wFirma MCP i iFirma MCP vs oficjalny OAuth 2.1 MCP w inFakt i Fakturowni + bezpieczeństwo KSeF 2.0](https://softopinie.pl/wfirma-mcp-ifirma-mcp-ksiegowosc-ai-2026/)
   * [SeoHost VPS NVMe KVM (37 planów): dobór RAM pod Docker / n8n vs Make.com Core](https://softopinie.pl/seohost-vps-nvme-opinie-tani-vps-n8n-2026/)
