@@ -15,6 +15,7 @@ Pełne testy, pomiary wydajności i tabele porównawcze publikujemy na [SoftOpin
 * [Menedżery haseł](#menedżery-haseł)
 * [Email marketing i automatyzacja (n8n vs Make.com)](#email-marketing-i-automatyzacja-n8n-vs-makecom)
 * [Narzędzia AI, SEO i monitoring marki](#narzędzia-ai-seo-i-monitoring-marki)
+* [Obsługa klienta i contact center](#obsługa-klienta-i-contact-center)
 * [Fakturowanie, KSeF 2.0 i serwery MCP dla Claude AI](#fakturowanie-ksef-20-i-serwery-mcp-dla-claude-ai)
 * [Konta firmowe JDG i wymiana walut (FX)](#konta-firmowe-jdg-i-wymiana-walut-fx)
 * [Aktywne kody rabatowe i nowości (stan na 05.12.2026)](#aktywne-kody-rabatowe-i-nowości-stan-na-05122026)
@@ -91,6 +92,16 @@ Polskie i zagraniczne aplikacje do optymalizacji treści pod Google i wyszukiwar
 | **Surfer SEO (Surfer.ai)** | Zaawansowane SEO | Pakiety w euro od 49 EUR do 299 EUR/mc | Większe zespoły i agencje pracujące na rynkach zagranicznych | [Surfer SEO vs NeuronWriter 2026](https://softopinie.pl/surfer-seo-vs-neuronwriter-2026/) |
 | **Brand24** | Monitoring internetu i mediów | Individual od 299 zł/mc (w rozliczeniu rocznym) | Agencje, sklepy internetowe i marki pilnujące opinii w sieci (aktualizacja 12/2026: zawiera autoryzowany komentarz Mikołaja Winkiela, Chief Evangelist Brand24) | [Brand24 recenzja po 3 miesiącach (z komentarzem Chief Evangelist)](https://softopinie.pl/brand24-recenzja-2026/) |
 | **Jasper / Writesonic** | Copywriting AI | Jasper Pro od 59 USD/mc, Writesonic Starter od 79 USD/mc | Działy marketingu z dużym budżetem na treści anglojęzyczne | [Ranking narzędzi AI do treści 2026](https://softopinie.pl/narzedzia-ai-do-tworzenia-tresci-2026/) |
+
+---
+
+## Obsługa klienta i contact center
+
+Narzędzia dla infolinii, biur obsługi klienta i zespołów sprzedaży telefonicznej.
+
+| Narzędzie | Kategoria | Ceny bazowe (grudzień 2026) | Dla kogo ma sens | Test i recenzja |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Aftertalk](https://aftertalk.co)** | Automatyczna ocena jakości rozmów (AutoQA) | Wycena indywidualna (brak publicznego cennika); 14 dni testu do 10 godzin nagrań, bez karty | Polska firma. Infolinie i sprzedaż telefoniczna, które nagrywają rozmowy i chcą oceniać każdą według własnej karty oceny, a nie próbkę. Ograniczenia: przyjmuje tylko pliki audio do 50 MB, eksport CSV/XLSX dopiero w płatnym planie | brak (zgłoszenie producenta) |
 
 ---
 
